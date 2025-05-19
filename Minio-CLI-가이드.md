@@ -1,0 +1,47 @@
+# 설치
+
+```BASH
+curl https://dl.min.io/client/mc/release/linux-amd64/mc \
+  --create-dirs \
+  -o $HOME/minio-binaries/mc
+```
+
+```bash
+chmod +x $HOME/minio-binaries/mc
+export PATH=$PATH:$HOME/minio-binaries/
+```
+
+# 버킷 연결
+
+```bash
+mc config host add minio http://호스트:포트 {유저명} {비번}
+```
+
+
+# 사용 방법
+
+
+> [!tip]
+> 커맨드 마다 옵션 --[args] 사용해 덮어쓰기 삭제 등.. 
+
+### 푸시
+```
+mc cp --recursive /my/jdk minio/docker/user1
+```
+
+### 클론
+```
+mc mirror minio/docker/user1/ /my/jdk
+```
+
+
+
+
+
+
+
+
+
+
+
+
