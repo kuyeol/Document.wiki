@@ -11,7 +11,7 @@
 `sudo apt install certbot python3-certbot-nginx`
 
 - 인증서 도메인 설정
-`sudo certbot --nginx -d ung.ddns.net`
+`sudo certbot --nginx -d 사용도메인`
 
 > [!tip]
 > 해당 구성만 완료 시
