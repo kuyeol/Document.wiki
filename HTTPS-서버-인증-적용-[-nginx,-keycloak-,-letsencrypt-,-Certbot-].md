@@ -19,7 +19,7 @@
 > ***발급 받은 인증서 키를 공유하여 인증허가***
 
 
-## Keycloak
+# Keycloak
 
 ```yaml
 services:
@@ -71,8 +71,19 @@ services:
 >```
 
 
-## Nginx 
+> [!Note]
+> todo : 인증키를 서버에 적용 방법 정리 하기
+
+
+
+# Nginx 
+
+- 구성 파일 정의 참조 링크 : 
+    - https://medium.com/@sergey.dudik/nginx-and-keycloak-a-perfect-pair-for-gateway-security-41a801e741f9
+    - https://www.cyberciti.biz/faq/how-to-configure-nginx-with-free-lets-encrypt-ssl-certificate-on-debian-or-ubuntu-linux/
+    - https://nginx.org/en/docs/http/configuring_https_servers.html
+
 
 ### port를 경로로 전달 
 
-## letsencrypt/Certbot
+https://testcontainers.com/guides/securing-spring-boot-microservice-using-keycloak-and-testcontainers/#_export_keycloak_realm_configuration
