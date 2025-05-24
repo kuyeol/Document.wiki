@@ -19,7 +19,7 @@
 > ***발급 받은 인증서 키를 공유하여 인증허가***
 
 
-# Keycloak
+## Keycloak
 
 ```yaml
 services:
@@ -76,7 +76,7 @@ services:
 
 
 
-# Nginx 
+## Nginx 
 
 - 구성 파일 정의 참조 링크 : 
     - https://medium.com/@sergey.dudik/nginx-and-keycloak-a-perfect-pair-for-gateway-security-41a801e741f9
