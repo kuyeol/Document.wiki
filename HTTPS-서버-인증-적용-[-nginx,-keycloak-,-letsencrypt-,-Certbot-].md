@@ -89,3 +89,4 @@ services:
 ## 자바 백엔드에서 키클록 인증 
 
 - 링크 : https://testcontainers.com/guides/securing-spring-boot-microservice-using-keycloak-and-testcontainers/#_export_keycloak_realm_configuration
+- https://github.com/summu1985/camel-with-quarkus/tree/selfsigned-cert
