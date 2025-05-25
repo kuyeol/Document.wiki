@@ -90,3 +90,5 @@ services:
 
 - 링크 : https://testcontainers.com/guides/securing-spring-boot-microservice-using-keycloak-and-testcontainers/#_export_keycloak_realm_configuration
 - https://github.com/summu1985/camel-with-quarkus/tree/selfsigned-cert
+- https://developer.auth0.com/resources/guides/api/quarkus/basic-authorization
+- https://developer.auth0.com/resources/guides/web-app/quarkus/basic-authentication#create-a-quarkus-app
