@@ -31,7 +31,7 @@ Pojo pojo =mapper.readValue(  json,Pojo.class );
 ### 배열 객체 
 
 > [!Caution]
-> 객체 배열 `[]` 전달 안될 시 에러 
+> 객체 배열 `[]` 심볼 전달 안될 시 에러 
 
 ```json
 {
