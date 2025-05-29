@@ -2,6 +2,10 @@
 
 ## Jackson Library
 
+- 레퍼런스 링크
+  - https://github.com/FasterXML/jackson-databind
+  - https://jenkov.com/tutorials/java-json/jackson-objectmapper.html
+
 ### 단일 객체
 
 ```json
