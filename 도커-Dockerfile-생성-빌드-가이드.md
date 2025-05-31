@@ -33,7 +33,39 @@ docker run -it  -d \
 -e HCP_CLIENT_SECRET=$HCP_CLIENT_SECRET \
 $IMG_NAME:$VERSION
 ```
+```shell
+```shell
+#!/bin/bash
+set -e
 
+# MinIO 설정
+echo "🛰   Setting MinIO alias..."
+mc alias set minio http://$HOST:9002 $USERNAME $PASSWORD
+
+echo "🔄  Syncing from MinIO..."
+mc mirror minio/docker/$USERNAME/ /workspace || echo "⚠  Mirror failed, continuing..."
+
+# 최신 JAR 파일 실행
+echo "🔍  Searching for the latest JAR file..."
+
+# Workspace 디렉토리 기준으로 JAR 파일 탐색 및 정렬
+LATEST_JAR=$(find /workspace -type f -name "*.jar" | sort -V | tail -n 1)
+
+if [ -z "$LATEST_JAR" ]; then
+    echo "❌ No JAR file found in /workspace. Exiting."
+    exit 1
+fi
+
+echo "✔  Found JAR file: $LATEST_JAR"
+echo "🚀  Launching application..."
+java -jar "$LATEST_JAR"
+
+# 추가적으로 컨테이너에 전달된 명령 실행
+echo "🔄  Executing passed-in command..."
+exec "$@"
+
+```
+```
 
 ```dockerfile
 FROM ubuntu:latest
