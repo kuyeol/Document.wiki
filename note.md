@@ -1,6 +1,6 @@
 아래 내용을 `keycloak-minio-google-integration.md` 파일로 저장하시면 됩니다.
 
-```markdown
+
 # Google SSO + Keycloak + MinIO 사용자명 및 권한 관리
 
 ## 1. 사용자명, 이메일 등 정보 매핑
@@ -78,6 +78,6 @@
 - **사용자명/속성**: Keycloak Identity Provider의 Mapper에서 매핑
 - **권한(roles)**: Default Role, Claim Mapper, 또는 커스텀 SPI로 자동 할당
 - **MinIO**: OIDC Claim 기반 정책 적용
-```
+
 
 이 내용을 복사해서 원하는 파일명으로 저장하시면 됩니다.
