@@ -22,10 +22,6 @@ mc alias set minio http://$호스트:9000 $유저명 $비번
 mc config host add minio http://$호스트:9000 $유저명 $비번
 ```
 
-```bash
-# 구버전
-mc config host add minio http://호스트:포트 {유저명} {비번}
-```
 
 
 # 사용 방법
