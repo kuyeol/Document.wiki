@@ -34,15 +34,16 @@ mc config host add minio http://호스트:포트 {유저명} {비번}
 > [!tip]
 > 커맨드 마다 옵션 --[args] 사용해 덮어쓰기 삭제 등.. 
 
-### 푸시
+### Pull `mirror` 버킷 -> 로컬
+```
+mc mirror minio/docker/user1/ /my/jdk
+```
+
+### Push `cp`로컬 -> 버킷 
 ```
 mc cp --recursive /my/jdk minio/docker/user1
 ```
 
-### 클론
-```
-mc mirror minio/docker/user1/ /my/jdk
-```
 
 
 
