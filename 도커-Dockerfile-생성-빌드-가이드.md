@@ -14,12 +14,13 @@
 > - `export` `VERSION`=버전
 > - `docker` `build` `-t` $`IMG_NAME`:$VERSION `.`
 
-export HOST=호스트명
-export USERNAME=아이디
-export PASSWORD=비번
-export HCP_CLIENT_ID=아이디
-export HCP_CLIENT_SECRET=비번
-export HOST_PORT=외부노출포트명
+- 컨테이너 실행에 동적으로 인수 전달
+    - export HOST=호스트명
+    - export USERNAME=아이디
+    - export PASSWORD=비번
+    - export HCP_CLIENT_ID=아이디
+    - export HCP_CLIENT_SECRET=비번
+    - export HOST_PORT=외부노출포트명
 
 ```shell
 docker run -it  -d \
