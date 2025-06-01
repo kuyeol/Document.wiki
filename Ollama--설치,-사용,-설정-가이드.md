@@ -11,7 +11,7 @@
 journalctl -e -u ollama
 ```
 
-## 1. 업데이트 재설치 
+## 1. 업데이트 재설치 / ✅ 해결
 - 설치 스크립트와 동일
   - curl -fsSL https://ollama.com/install.sh | sh
 
