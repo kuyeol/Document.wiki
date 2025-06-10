@@ -16,17 +16,19 @@
 
 - 컨테이너 실행에 동적으로 인수 전달
     - export HOST=호스트명
-    - export USERNAME=아이디
-    - export PASSWORD=비번
+    - export SERVICE_NAME=배포 서비스명,버킷 경로 사용
+    - export USERNAME=아이디,미나이오
+    - export PASSWORD=비번,미나이오
     - export HCP_CLIENT_ID=아이디
     - export HCP_CLIENT_SECRET=비번
     - export HOST_PORT=외부노출포트명
 
 ```shell
 docker run -it  -d \
---name <사용컨테이너이름지정>  \
--p HOST_PORT:8080 \
+--name $SEVICE_NAME  \
+-p HOST_PORT:$HOST_PORT \
 -e HOST=$HOST \
+-e SERVICE_NAME=$SERVICE_NAME \
 -e USERNAME=$USERNAME\
 -e PASSWORD=$PASSWORD \
 -e HCP_CLIENT_ID=$HCP_CLIENT_ID \
