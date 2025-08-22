@@ -1,4 +1,6 @@
-
+> [!note]
+> `A` && `B`
+> 두 조건 중 **하나라도** `boolean` 만족하면 종료
 ```java
 int roomInBelly = 5;
 
@@ -11,6 +13,3 @@ void eatCheese(int bitesOfCheese) {
 }
 ```
 
-> [!note]
-> `bitesOfCheese > 0` && `roomInBelly > 0`
-> 두 조건 중 **하나라도** `boolean` 만족하면 종료
